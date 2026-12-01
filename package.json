@@ -99,7 +99,7 @@
         "abort-controller": "3.0.0",
         "axios": "1.20.0",
         "codecov": "3.8.3",
-        "cross-spawn": "7.0.6",
+        "cross-spawn": "7.1.2",
         "eslint": "10.6.0",
         "eslint-config-prettier": "10.1.8",
         "eslint-plugin-prettier": "5.5.6",
