@@ -42,6 +42,8 @@ sure to migrate your projects: https://heyapi.dev/openapi-ts/migrating.html#open
 npm install openapi-typescript-codegen --save-dev
 ```
 
+The `openapi` CLI needs Node.js 22.12 or newer (since version 0.32.0).
+
 ## Usage
 
 ```
@@ -62,8 +64,8 @@ $ openapi --help
     --exportModels <value>    Write models to disk (default: true)
     --exportSchemas <value>   Write schemas to disk (default: false)
     --indent <value>          Indentation options [4, 2, tab] (default: "4")
-    --postfixServices         Service name postfix (default: "Service")
-    --postfixModels           Model name postfix
+    --postfixServices <value> Service name postfix (default: "Service")
+    --postfixModels <value>   Model name postfix
     --request <value>         Path to custom request file
     -h, --help                display help for command
 
@@ -86,8 +88,6 @@ If you or your company use the OpenAPI Typescript Codegen, please consider suppo
 [npm-image]: https://img.shields.io/npm/v/openapi-typescript-codegen.svg
 [license-url]: LICENSE
 [license-image]: http://img.shields.io/npm/l/openapi-typescript-codegen.svg
-[coverage-url]: https://codecov.io/gh/ferdikoomen/openapi-typescript-codegen
-[coverage-image]: https://img.shields.io/codecov/c/github/ferdikoomen/openapi-typescript-codegen.svg
 [downloads-url]: http://npm-stat.com/charts.html?package=openapi-typescript-codegen
 [downloads-image]: http://img.shields.io/npm/dm/openapi-typescript-codegen.svg
 [build-url]: https://circleci.com/gh/ferdikoomen/openapi-typescript-codegen/tree/main

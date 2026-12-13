@@ -1,6 +1,26 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [0.32.0] - 2026-12-13
+### Changed
+- The `openapi` CLI now needs Node.js 22.12 or newer (`commander` 15 is ESM-only)
+### Fixed
+- Upgraded dependencies
+- Resolved all open Dependabot security alerts
+- Upgraded CircleCI config to version 2.1
+### Removed
+- Removed the deprecated `codecov` package and CI upload step
+
+## [0.31.0] - 2026-06-20
+### Fixed
+- Upgraded dependencies
+- TypeScript 6 compatibility
+- Build script fix
+
+## [0.30.0] - 2025-12-22
+### Fixed
+- Upgraded dependencies
+
 ## [0.29.0] - 2024-04-05
 > Please migrate your projects to use [@hey-api/openapi-ts](https://github.com/hey-api/openapi-ts)
 
