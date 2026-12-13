@@ -1,4 +1,4 @@
-version: 2
+version: 2.1
 jobs:
   build:
     docker:
@@ -27,3 +27,7 @@ jobs:
 #      - run:
 #          name: Run e2e tests
 #          command: npm run test:e2e
+workflows:
+  build:
+    jobs:
+      - build
