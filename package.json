@@ -77,7 +77,7 @@
         "@angular/platform-browser": "22.3.3",
         "@angular/platform-browser-dynamic": "22.3.3",
         "@angular/router": "22.3.3",
-        "@babel/core": "7.29.19",
+        "@babel/core": "8.1.7",
         "@babel/preset-env": "7.29.17",
         "@babel/preset-typescript": "7.29.17",
         "@eslint/js": "10.0.1",
