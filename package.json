@@ -103,7 +103,7 @@
         "eslint-plugin-simple-import-sort": "14.0.0",
         "express": "5.3.0",
         "form-data": "4.0.7",
-        "glob": "15.0.3",
+        "glob": "15.0.14",
         "globals": "17.15.0",
         "jest": "30.5.2",
         "jest-cli": "30.5.2",
